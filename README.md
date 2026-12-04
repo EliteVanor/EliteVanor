@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Khoi Bui, ML / AI engineer" width="100%">
 </p>
 
-I build computer vision, NLP and forecasting systems, with 5+ years of competitive programming behind me. I study at UBC and I am looking for ML / AI engineering internships.
+I build computer vision, NLP and forecasting systems, with 5+ years of competitive programming experience. I study at UBC and I am looking for ML / AI engineering internships.
 
 ### selected work
 
