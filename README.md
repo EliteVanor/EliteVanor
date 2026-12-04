@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Khoi Bui, ML / AI engineer" width="100%">
 </p>
 
-I build computer vision, NLP and forecasting systems. I study at UBC and I am looking for ML / AI engineering internships.
+I build computer vision, NLP and forecasting systems, with 5+ years of competitive programming behind me. I study at UBC and I am looking for ML / AI engineering internships.
 
 ### selected work
 
@@ -15,9 +15,20 @@ I build computer vision, NLP and forecasting systems. I study at UBC and I am lo
 ### experience
 
 ```text
-2026         ML Researcher
-2024         AI Engineer Intern
-2022 - 2023  CTO
+2026 - present  ML Researcher
+2025 - 2026     Teaching Assistant
+2024            AI Engineer Intern
+2023            Intern
+2022 - 2023     Founder / CTO
+```
+
+### awards
+
+```text
+2023  3rd prize · SV.Startup V, Vietnam National Competition
+2022  2nd prize · Municipal Competition for Gifted Students in CS
+2022  Honorable Mention · ICPC Vietnam National Programming Contest
+      Outstanding Student of Hanoi · Dean's Scholar (Science Scholar)
 ```
 
 ### stack
@@ -27,6 +38,7 @@ languages   Python · Java · C++ · JavaScript
 frameworks  React · Node.js · Flask
 ml / data   PyTorch · TensorFlow · scikit-learn · YOLO · OpenCV · MediaPipe · Pandas · NLP
 tools       Git · Docker · Vercel · Firebase · Figma · Roboflow · Claude
+spoken      English · Vietnamese
 ```
 
 ### education
