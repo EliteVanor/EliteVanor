@@ -7,22 +7,17 @@ I build computer vision, NLP and forecasting systems. I study at UBC and I am lo
 ### selected work
 
 <p align="center">
+  <img src="assets/card-investhepi.svg" alt="InvestHepi: v18 current release, AI market briefings and news" width="32%">
   <a href="https://github.com/EliteVanor/AI-Care"><img src="assets/card-ai-care.svg" alt="AI Care: 99.3% detection mAP, elderly fall and stroke detection" width="32%"></a>
-  <a href="https://github.com/EliteVanor/FPT-Search_Algorithm"><img src="assets/card-fpt-search.svg" alt="FPT Search: 97.8% lower search latency, Vietnamese medical-article search" width="32%"></a>
-  <a href="https://github.com/EliteVanor/Karing-Webapp"><img src="assets/card-karing.svg" alt="Karing: 60+ families connected, stroke home-care platform" width="32%"></a>
+  <img src="assets/card-posturex.svg" alt="PostureX: 95% posture accuracy, real-time posture detection web app" width="32%">
 </p>
 
 ### experience
 
 ```text
-2026.05 - 2026.09  ML Researcher       Business AI Lab, National Economic University
-                   Forecast revenue growth for 391 firms. 6 models, 13 configs,
-                   Gradient Boosting R^2 = 0.316. 93.22% on CIFAR-10 via CNN ablation.
-2024.06 - 2024.09  AI Engineer Intern  FPT Corporation
-                   Vietnamese keyword search over 2,816 medical articles.
-                   Latency down 97.8% on article bodies (29.3 to 0.66 ms).
-2022.03 - 2023.04  CTO                 Karing Webapp
-                   Led 7 people. 3rd place, SV.Startup V Vietnam National Competition.
+2026         ML Researcher
+2024         AI Engineer Intern
+2022 - 2023  CTO
 ```
 
 ### stack
@@ -37,8 +32,8 @@ tools       Git · Docker · Vercel · Firebase · Figma · Roboflow · Claude
 ### education
 
 ```text
-UBC   BSc Cognitive Systems: Computational Intelligence and Design
-      CGPA 89.6% · expected May 2029
+ubc  BSc Cognitive Systems
+     Computational Intelligence and Design · expected May 2029
 ```
 
 Publication: Bui, D. K. (2023). "A Web-Based Solution to Caring for Stroke Patients at Home in Vietnam." 17th NEU-KKU International Conference on Socio-Economic and Environmental Issues in Development.
