@@ -7,9 +7,9 @@ I build computer vision, NLP and forecasting systems. I study at UBC and I am lo
 ### selected work
 
 <p align="center">
-  <img src="assets/card-investhepi.svg" alt="InvestHepi: v18 current release, AI market briefings and news" width="32%">
+  <a href="https://github.com/EliteVanor/InvestHepi"><img src="assets/card-investhepi.svg" alt="InvestHepi: 8 interface languages, AI news briefings with graded calls" width="32%"></a>
   <a href="https://github.com/EliteVanor/AI-Care"><img src="assets/card-ai-care.svg" alt="AI Care: 99.3% detection mAP, elderly fall and stroke detection" width="32%"></a>
-  <img src="assets/card-posturex.svg" alt="PostureX: 95% posture accuracy, real-time posture detection web app" width="32%">
+  <a href="https://github.com/EliteVanor/Posture-X"><img src="assets/card-posturex.svg" alt="PostureX: 10 in-browser posture checks per second, real-time webcam posture coaching" width="32%"></a>
 </p>
 
 ### experience
