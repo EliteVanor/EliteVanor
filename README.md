@@ -28,4 +28,4 @@ Publication: Bui, D. K. (2023). "A Web-Based Solution to Caring for Stroke Patie
 
 ### Contact
 
-[LinkedIn](https://linkedin.com/in/bui-duc-khoi) · [duckhoi2812@gmail.com](mailto:duckhoi2812@gmail.com)
+[duckhoi2812@gmail.com](mailto:duckhoi2812@gmail.com)
