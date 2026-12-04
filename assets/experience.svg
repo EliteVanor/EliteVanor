@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="272" viewBox="0 0 880 272" role="img" aria-label="Experience: ML Researcher 2026 to present, Teaching Assistant 2025 to 2026, AI Engineer Intern 2024, Startup Founder and CTO 2022 to 2023">
+  <rect x="0.5" y="0.5" width="879" height="271" rx="10" fill="#0b0f14" stroke="#1f2a37"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+    <text x="32" y="32" font-size="12" fill="#7d8a99">period</text>
+    <text x="210" y="32" font-size="12" fill="#7d8a99">role</text>
+    <text x="600" y="32" font-size="11" fill="#7d8a99">2022</text>
+    <line x1="600" y1="42" x2="600" y2="258" stroke="#1f2a37" stroke-dasharray="2 4"/>
+    <text x="646" y="32" font-size="11" fill="#7d8a99">2023</text>
+    <line x1="646" y1="42" x2="646" y2="258" stroke="#1f2a37" stroke-dasharray="2 4"/>
+    <text x="692" y="32" font-size="11" fill="#7d8a99">2024</text>
+    <line x1="692" y1="42" x2="692" y2="258" stroke="#1f2a37" stroke-dasharray="2 4"/>
+    <text x="738" y="32" font-size="11" fill="#7d8a99">2025</text>
+    <line x1="738" y1="42" x2="738" y2="258" stroke="#1f2a37" stroke-dasharray="2 4"/>
+    <text x="784" y="32" font-size="11" fill="#7d8a99">2026</text>
+    <line x1="784" y1="42" x2="784" y2="258" stroke="#1f2a37" stroke-dasharray="2 4"/>
+    <line x1="24" y1="44" x2="856" y2="44" stroke="#1f2a37"/>
+    <line x1="190" y1="72" x2="190" y2="228" stroke="#1f2a37" stroke-width="2"/>
+    <text x="32" y="77" font-size="14" fill="#9aa7b5">2026 - present</text>
+    <circle cx="190" cy="72" r="6" fill="#3dd9c4"/>
+    <text x="218" y="77" font-size="16" font-weight="700" fill="#e6edf3">ML Researcher</text>
+    <rect x="799.3" y="68" width="28.8" height="8" rx="4" fill="#3dd9c4" fill-opacity="1"/>
+    <text x="32" y="129" font-size="14" fill="#9aa7b5">2025 - 2026</text>
+    <circle cx="190" cy="124" r="5" fill="#0b0f14" stroke="#3dd9c4" stroke-width="1.5"/>
+    <text x="218" y="129" font-size="16" font-weight="700" fill="#e6edf3">Teaching Assistant</text>
+    <rect x="764.8" y="120" width="30.7" height="8" rx="4" fill="#3dd9c4" fill-opacity="0.55"/>
+    <text x="32" y="181" font-size="14" fill="#9aa7b5">2024</text>
+    <circle cx="190" cy="176" r="5" fill="#0b0f14" stroke="#3dd9c4" stroke-width="1.5"/>
+    <text x="218" y="181" font-size="16" font-weight="700" fill="#e6edf3">AI Engineer Intern</text>
+    <rect x="711.2" y="172" width="11.5" height="8" rx="4" fill="#3dd9c4" fill-opacity="0.55"/>
+    <text x="32" y="233" font-size="14" fill="#9aa7b5">2022 - 2023</text>
+    <circle cx="190" cy="228" r="5" fill="#0b0f14" stroke="#3dd9c4" stroke-width="1.5"/>
+    <text x="218" y="233" font-size="16" font-weight="700" fill="#e6edf3">Startup Founder / CTO</text>
+    <rect x="607.7" y="224" width="49.8" height="8" rx="4" fill="#3dd9c4" fill-opacity="0.55"/>
+  </g>
+</svg>
